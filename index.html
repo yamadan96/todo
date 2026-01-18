@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプルTODOアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>シンプルTODOアプリ</h1>
+        </header>
+
+        <div class="input-section">
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="新しいTODOを入力..."
+                aria-label="新しいTODO"
+            >
+            <button id="add-btn" aria-label="TODOを追加">追加</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- TODOアイテムがここに表示されます -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
